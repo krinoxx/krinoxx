@@ -36,7 +36,6 @@ Burgos, España → objetivo a largo plazo: red team en Europa
 |------|-------------|
 | [ad-lab-setup](https://github.com/krinoxx/ad-lab-setup) | Lab de Active Directory — ataques ofensivos y mitigaciones |
 | [ctf-writeups](https://github.com/krinoxx/ctf-writeups) | Writeups de máquinas CTF con metodología detallada |
-| [recon-automator](https://github.com/krinoxx/recon-automator) | Script Bash de automatización de reconocimiento |
  
 ---
  
