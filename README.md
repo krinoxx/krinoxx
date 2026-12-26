@@ -1,4 +1,4 @@
-<img src="img/cabecera.svg" width="100%" alt="Krinoxx, seguridad ofensiva en directo">
+<img src="img/cabecera.svg" width="100%" alt="Krinoxx, offensive security and pentesting">
 
 # Hey, soy Mario
 
