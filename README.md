@@ -1,3 +1,5 @@
+<img src="img/cabecera.svg" width="100%" alt="Krinoxx, seguridad ofensiva en directo">
+
 # Hey, soy Mario
 
 Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy preparando la eJPT y lo voy enseñando en directo. A largo plazo quiero trabajar en un red team.
@@ -7,6 +9,6 @@ Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy prepa
 - Subo mis [writeups de CTF](https://github.com/krinoxx/ctf-writeups) paso a paso
 - Me muevo entre Linux, Windows Server, Burp, Bash y Java
 
-Me encuentras en [Twitch](https://www.twitch.tv/krinoxx3), [YouTube](https://www.youtube.com/@krinoxx), [TikTok](https://www.tiktok.com/@krinoxx3), [Instagram](https://www.instagram.com/krinoxx3/), [LinkedIn](https://www.linkedin.com/in/marioperezpedrosa) y en el [Discord de Secur0 Group Burgos](https://discord.gg/vebupVcJf). También por [correo](mailto:marioperezpedrosa2007@gmail.com).
+<a href="https://www.twitch.tv/krinoxx3"><img src="img/twitch.svg" alt="Twitch"></a> <a href="https://www.youtube.com/@krinoxx"><img src="img/youtube.svg" alt="YouTube"></a> <a href="https://www.tiktok.com/@krinoxx3"><img src="img/tiktok.svg" alt="TikTok"></a> <a href="https://www.instagram.com/krinoxx3/"><img src="img/instagram.svg" alt="Instagram"></a> <a href="https://www.linkedin.com/in/marioperezpedrosa"><img src="img/linkedin.svg" alt="LinkedIn"></a> <a href="https://discord.gg/vebupVcJf"><img src="img/discord.svg" alt="Discord de Secur0 Group Burgos"></a> <a href="mailto:marioperezpedrosa2007@gmail.com"><img src="img/gmail.svg" alt="Correo"></a>
 
-![Tokens que llevo gastados con Claude Code y Codex](tokens.svg)
+<img src="tokens.svg" alt="Tokens que llevo gastados con Claude Code y Codex">
