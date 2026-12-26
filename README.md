@@ -1,45 +1,12 @@
-# Hey, soy Mario 👋
- 
-Técnico de sistemas orientado a la seguridad ofensiva.  
-Grado Superior DAM · SMR · Erasmus Porto 2025  
-Burgos, España → objetivo a largo plazo: red team en Europa
- 
----
- 
-## 🔧 Stack técnico
- 
-**Sistemas y redes**  
-`Windows Server 2022` `Active Directory` `Samba4` `Ubuntu` `Kali Linux` `Arch Linux`  
-`TCP/IP` `DNS` `DHCP` `SSH` `NFS` `FTP`
- 
-**Seguridad ofensiva**  
-`nmap` `Hydra` `Metasploit` `Burp Suite` `BloodHound` `Impacket` `CrackMapExec` `searchsploit`  
-`Reconocimiento` `Fuerza bruta` `Enumeración` `Escalada de privilegios` `AD Attacks`
- 
-**Desarrollo**  
-`Java` `Bash` `SQL` `Git`
- 
----
- 
-## 🎯 Ahora mismo
- 
-- 📚 Cursando **DAM** — Desarrollo de Aplicaciones Multiplataforma
-- 🔐 Preparando la certificación **eJPT** (INE Security)
-- 🐳 Resolviendo máquinas CTF con writeups documentados
-- 🏗️ AD Home Lab con 5 ataques documentados: BloodHound · Kerberoasting · PtH · AS-REP · DCSync
- 
----
- 
-## 📁 Repositorios
- 
-| Repo | Descripción |
-|------|-------------|
-| [ad-lab-setup](https://github.com/krinoxx/ad-lab-setup) | Lab de Active Directory — ataques ofensivos y mitigaciones |
-| [ctf-writeups](https://github.com/krinoxx/ctf-writeups) | Writeups de máquinas CTF con metodología detallada |
- 
----
- 
-## 📬 Contacto
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/marioperezpedrosa)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:marioperezpedrosa2007@gmail.com)
+# Hey, soy Mario
+
+Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy preparando la eJPT y lo voy enseñando en directo. A largo plazo quiero trabajar en un red team.
+
+- Vengo de SMR y estuve de Erasmus en Oporto en 2025
+- Monté un [laboratorio de Active Directory](https://github.com/krinoxx/ad-lab-setup) para atacarlo y aprender a defenderlo
+- Subo mis [writeups de CTF](https://github.com/krinoxx/ctf-writeups) paso a paso
+- Me muevo entre Linux, Windows Server, Burp, Bash y Java
+
+Me encuentras en [Twitch](https://www.twitch.tv/krinoxx3), [YouTube](https://www.youtube.com/@krinoxx), [TikTok](https://www.tiktok.com/@krinoxx3), [Instagram](https://www.instagram.com/krinoxx3/), [LinkedIn](https://www.linkedin.com/in/marioperezpedrosa) y en el [Discord de Secur0 Group Burgos](https://discord.gg/vebupVcJf). También por [correo](mailto:marioperezpedrosa2007@gmail.com).
+
+![Tokens que llevo gastados con Claude Code y Codex](tokens.svg)

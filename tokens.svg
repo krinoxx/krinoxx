@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="208" viewBox="0 0 680 208" role="img" aria-label="Krinoxx: 1.99B tokens con Claude Code y Codex">
+<defs><radialGradient id="l" cx="1" cy="0" r="1"><stop stop-color="#7a35ff" stop-opacity=".34"/><stop offset=".62" stop-color="#7a35ff" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#a9a2b8;font-size:13px}.t{font-size:19px;font-weight:700;fill:#fff}.n{font-size:34px;font-weight:700}.p{font-size:12px;fill:#8d869c}</style>
+<rect x=".5" y=".5" width="679" height="207" rx="18" fill="#0e0c13" stroke="#2b2438"/><rect x=".5" y=".5" width="679" height="207" rx="18" fill="url(#l)"/>
+<text x="32" y="42" class="t">Krinoxx</text><text x="32" y="62">@krinoxx</text><text x="648" y="42" text-anchor="end">Claude Code + Codex</text>
+<path d="M32 78h616" stroke="#2b2438"/><text x="32" y="112" class="e">Tokens</text><text x="32" y="152" class="n" style="fill:#b98cff">1.99B</text><text x="254" y="112" class="e">Valor en API</text><text x="254" y="152" class="n" style="fill:#5ee6a8">$1.2K</text><path d="M232 96v62" stroke="#2b2438"/><text x="476" y="112" class="e">Días con IA</text><text x="476" y="152" class="n" style="fill:#ffffff">25</text><path d="M454 96v62" stroke="#2b2438"/>
+<text x="32" y="188" class="p">Desde el 20 nov 2026 · valor a precio de API, no lo que pago</text><text x="648" y="188" class="p" text-anchor="end">Actualizado el 26 dic 2026</text>
+</svg>
