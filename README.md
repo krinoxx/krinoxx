@@ -1,6 +1,6 @@
 <img src="img/cabecera.svg" width="100%" alt="Krinoxx, offensive security and pentesting">
 
-# Hey, soy Mario
+# Hey, soy Krinoxx
 
 Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy preparando la eJPT y lo voy enseñando en directo. A largo plazo quiero trabajar en un red team.
 
