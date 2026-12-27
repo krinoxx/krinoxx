@@ -2,7 +2,7 @@
 
 # Hey, soy Krinoxx
 
-Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy preparando la eJPT y lo voy enseñando en directo. A largo plazo quiero trabajar en un red team.
+Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy preparando la eJPT y lo voy enseñando en directo. A largo plazo quiero trabajar en red team.
 
 - Vengo de SMR y estuve de Erasmus en Oporto en 2025
 - Monté un [laboratorio de Active Directory](https://github.com/krinoxx/ad-lab-setup) para atacarlo y aprender a defenderlo
