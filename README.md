@@ -11,4 +11,4 @@ Estudio DAM en Burgos y aprendo seguridad ofensiva por mi cuenta. Me estoy prepa
 
 <a href="https://www.twitch.tv/krinoxx3"><img src="img/twitch.svg" alt="Twitch"></a> <a href="https://www.youtube.com/@krinoxx"><img src="img/youtube.svg" alt="YouTube"></a> <a href="https://www.tiktok.com/@krinoxx3"><img src="img/tiktok.svg" alt="TikTok"></a> <a href="https://www.instagram.com/krinoxx3/"><img src="img/instagram.svg" alt="Instagram"></a> <a href="https://www.linkedin.com/in/marioperezpedrosa"><img src="img/linkedin.svg" alt="LinkedIn"></a> <a href="https://discord.gg/vebupVcJf"><img src="img/discord.svg" alt="Discord de Secur0 Group Burgos"></a> <a href="mailto:krinoxx3@proton.me"><img src="img/gmail.svg" alt="Correo"></a>
 
-<img src="tokens.svg" alt="Tokens que llevo gastados con Claude Code y Codex">
+<a href="https://tokscale.ai/u/krinoxx"><img src="https://tokscale.ai/api/embed/krinoxx/svg?color=purple&tokens=compact&cost=full" alt="Tokens que llevo gastados con Claude Code y Codex, en Tokscale"></a>
