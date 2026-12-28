@@ -2,15 +2,13 @@
 
 # Hey, soy Krinoxx
 
-Hago seguridad ofensiva desde Burgos. Rompo máquinas, monto laboratorios y escribo cómo he entrado y cómo se arregla. También lo enseño en directo en Twitch.
+Técnico de sistemas especializado en seguridad ofensiva. Trabajo sobre todo el pentesting de redes, aplicaciones web y entornos Active Directory.
 
-Vengo de sistemas, así que Windows Server y Active Directory los conozco también desde el lado del que los administra.
-
-- Administré Windows Server, Active Directory y Samba en Oporto (Erasmus, 2025)
-- Monté un [laboratorio de Active Directory](https://github.com/krinoxx/ad-lab-setup) para atacarlo y después cerrar cada agujero
-- Tengo más de 30 [writeups](https://github.com/krinoxx/ctf-writeups) de máquinas y laboratorios, paso a paso
-- Me muevo entre Linux, Windows Server, Burp, Bash y Java
-- Soy embajador de Secur0 en Burgos
+- **Sistemas:** Windows Server, Active Directory y Samba en producción (Oporto, 2025)
+- **[Laboratorio de Active Directory](https://github.com/krinoxx/ad-lab-setup):** montaje, ataques y mitigaciones
+- **[Writeups](https://github.com/krinoxx/ctf-writeups):** más de 30 máquinas y laboratorios resueltos paso a paso
+- **Herramientas:** Kali, Arch, Burp Suite, Nmap, Wireshark, Bash y Java
+- **Comunidad:** embajador de Secur0 en Burgos y directos en Twitch
 
 <a href="https://www.twitch.tv/krinoxx3"><img src="img/twitch.svg" alt="Twitch"></a> <a href="https://www.youtube.com/@krinoxx"><img src="img/youtube.svg" alt="YouTube"></a> <a href="https://www.tiktok.com/@krinoxx3"><img src="img/tiktok.svg" alt="TikTok"></a> <a href="https://www.instagram.com/krinoxx3/"><img src="img/instagram.svg" alt="Instagram"></a> <a href="https://www.linkedin.com/in/marioperezpedrosa"><img src="img/linkedin.svg" alt="LinkedIn"></a> <a href="https://discord.gg/vebupVcJf"><img src="img/discord.svg" alt="Discord de Secur0 Group Burgos"></a> <a href="mailto:krinoxx3@proton.me"><img src="img/gmail.svg" alt="Correo"></a>
 
